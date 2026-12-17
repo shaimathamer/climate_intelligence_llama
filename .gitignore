@@ -1,0 +1,10 @@
+
+venv/
+__pycache__/
+*.pyc
+
+faiss_db/
+data/reports/
+
+.env
+.DS_Store
